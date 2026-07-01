@@ -1,0 +1,6 @@
+{
+  "name": "EREDMCM Online Monitoring and Evaluation Platform",
+  "description": "An interactive monitoring and evaluation dashboard for the EREDMCM Project, featuring an Indicator Tracking Table (ITT), logframe analysis, SQL query playground, and AI-powered report generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
